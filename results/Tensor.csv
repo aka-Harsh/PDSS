@@ -1,0 +1,5 @@
+Implementation,MTTKRP Small Time (s),MTTKRP Small Speed-up,MTTKRP Large Time (s),MTTKRP Large Speed-up,CP-ALS Small Time (s),CP-ALS Small Speed-up,CP-ALS Large Time (s),CP-ALS Large Speed-up
+Baseline,2.0690,1.00x,3.8428,1.00x,-,-,-,-
+Optimized COO,0.2743,7.54x,1.4962,2.57x,0.4071,1.00x,0.9178,1.00x
+Optimized CSF,0.0023,912.40x,0.1227,31.33x,0.0029,138.13x,0.0551,16.66x
+DataFrame,1.2864,1.61x,2.3606,1.63x,-,-,-,-

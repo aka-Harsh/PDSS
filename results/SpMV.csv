@@ -1,0 +1,5 @@
+Implementation,Sparse Small Time (s),Sparse Small Speed-up,Sparse Large Time (s),Sparse Large Speed-up,Dense Small Time (s),Dense Small Speed-up,Dense Large Time (s),Dense Large Speed-up
+Baseline,2.0636,1.00x,4.9755,1.00x,2.0768,1.00x,4.3583,1.00x
+Optimized COO,0.2709,7.62x,1.8369,2.71x,0.5675,3.66x,0.838,5.20x
+Optimized CSR,0.0062,331.81x,0.0692,71.87x,0.0072,289.95x,0.018,242.79x
+DataFrame,2.8742,0.72x,6.0904,0.82x,2.9615,0.70x,6.7567,0.65x
